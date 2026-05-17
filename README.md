@@ -4,7 +4,7 @@ Site estático do catálogo digital — pronto para deploy no Vercel, Netlify, C
 
 ## Estrutura
 
-```
+``` 
 .
 ├── index.html          ← arquivo principal (catálogo)
 ├── favicon.svg         ← ícone da aba
