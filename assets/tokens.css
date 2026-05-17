@@ -1,0 +1,62 @@
+/* MicroRAR Design System — Tokens + base */
+@font-face { font-family: 'Montserrat'; src: url('fonts/Montserrat/Montserrat-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('fonts/Montserrat/Montserrat-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('fonts/Montserrat/Montserrat-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('fonts/Montserrat/Montserrat-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('fonts/Montserrat/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('fonts/Montserrat/Montserrat-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('fonts/Montserrat/Montserrat-ExtraBold.ttf') format('truetype'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('fonts/Montserrat/Montserrat-Black.ttf') format('truetype'); font-weight: 900; font-style: normal; font-display: swap; }
+
+:root {
+  /* Brand — Microrar */
+  --mr-blue:       #0E96D9;   /* azul royal vibrante — primário */
+  --mr-blue-600:   #1378B0;
+  --mr-blue-300:   #6FC2E8;
+  --mr-blue-100:   #BCE2F4;
+  --mr-blue-50:    #E8F4FB;
+
+  --mr-navy:       #0D2B4F;   /* azul marinho — secundário, fundos escuros */
+  --mr-navy-800:   #112F56;
+  --mr-navy-600:   #1E3F6B;
+  --mr-navy-400:   #4A658A;
+
+  --mr-ink:        #0A1A30;   /* texto headline em fundos claros */
+  --mr-text:       #1F3559;   /* texto corpo em fundos claros */
+  --mr-muted:      #6F7E94;
+  --mr-border:     #DCE3EC;
+
+  --mr-bg:         #F1F3F6;   /* cinza claríssimo — bg neutro */
+  --mr-bg-2:       #E6EBF0;
+  --mr-white:      #FFFFFF;
+
+  /* Acentos — uso restrito */
+  --mr-gold:       #D9A24C;
+  --mr-green:      #2DB672;
+  --mr-red:        #E25555;
+
+  /* Tipografia */
+  --mr-font: 'Montserrat', system-ui, sans-serif;
+
+  /* Raios e espaçamentos */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(13,43,79,.06), 0 1px 3px rgba(13,43,79,.04);
+  --shadow-md: 0 4px 14px rgba(13,43,79,.08), 0 2px 4px rgba(13,43,79,.04);
+  --shadow-lg: 0 18px 40px rgba(13,43,79,.14), 0 6px 12px rgba(13,43,79,.06);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--mr-font);
+  font-weight: 500;
+  color: var(--mr-text);
+  background: var(--mr-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}

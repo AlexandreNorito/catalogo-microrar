@@ -1,0 +1,18 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" width="280" height="100">
+  
+  <g fill="currentColor">
+    
+    <path d="M14 24 L40 12 L66 24 L62 32 L40 22 L18 32 Z"></path>
+    
+    <path d="M14 24 L14 60 L40 72 L40 36 Z"></path>
+    
+    <path d="M66 24 L66 60 L40 72 L40 36 Z" opacity=".9"></path>
+    
+    <path d="M40 12 L46 9 L70 21 L66 24 Z" opacity=".75"></path>
+  </g>
+  
+  <g>
+    <text x="84" y="60" font-family="Montserrat, sans-serif" font-weight="700" font-style="italic" font-size="38" letter-spacing="-1" fill="currentColor">Micro<tspan font-weight="900">RAR</tspan></text>
+  </g>
+</svg>

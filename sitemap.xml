@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://catalogo-microrar.vercel.app/</loc>
+    <lastmod>2026-05-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catalogo-microrar.vercel.app/" />
+    <image:image>
+      <image:loc>https://catalogo-microrar.vercel.app/og-image.jpg</image:loc>
+      <image:title>Catálogo MicroRAR · Soluções em Impressão e Identificação</image:title>
+      <image:caption>Capa do catálogo digital MicroRAR</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://catalogo-microrar.vercel.app/assets/img-embalagens.jpg</image:loc>
+      <image:title>Rótulos MicroRAR aplicados em embalagens</image:title>
+      <image:caption>Rótulos personalizados para alimentos, bebidas, cosméticos e indústria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://catalogo-microrar.vercel.app/assets/img-pulseira.jpg</image:loc>
+      <image:title>Pulseiras de identificação MicroRAR</image:title>
+      <image:caption>Pulseiras hospitalares e para eventos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://catalogo-microrar.vercel.app/assets/img-pessoas-impressora.jpg</image:loc>
+      <image:title>Outsourcing de impressão MicroRAR</image:title>
+      <image:caption>Locação de impressoras e equipamentos de TI</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://catalogo-microrar.vercel.app/#rotulos</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catalogo-microrar.vercel.app/#etiquetas</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catalogo-microrar.vercel.app/#pulseiras</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catalogo-microrar.vercel.app/#ribbons</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catalogo-microrar.vercel.app/#outsourcing</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>

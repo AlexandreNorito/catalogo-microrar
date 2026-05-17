@@ -1,0 +1,28 @@
+# MicroRAR
+
+> Indústria gráfica brasileira com mais de 20 anos de mercado, especialista em outsourcing de impressão e produção de rótulos, etiquetas, pulseiras de identificação e ribbons. Atendimento nacional B2B para indústria, hospitais, laboratórios, eventos, hotéis, varejo e logística.
+
+A MicroRAR (também conhecida como MicroRAR Soluções e MicroRAR Informática) oferece três linhas principais de negócio: produção sob medida (rótulos e embalagens), identificação inteligente (etiquetas e pulseiras) e infraestrutura de impressão (outsourcing e locação de equipamentos). Sede e operação no Brasil, atendimento nacional.
+
+## Catálogo digital
+
+- [Catálogo completo](https://catalogo-microrar.vercel.app/): visão geral de todas as linhas de produto e serviço.
+- [Rótulos personalizados](https://catalogo-microrar.vercel.app/#rotulos): rótulos em BOPP Padrão, BOPP Metalizado, BOPP Transparente, vinil, couchê e térmico. Atende suplementos alimentares, indústria química, automotivo (aditivos e lubrificantes), alimentos, cosméticos, dermocosméticos e bebidas (cervejas, vinhos, sucos).
+- [Etiquetas brancas](https://catalogo-microrar.vercel.app/#etiquetas): tabela completa com 8 substratos (Couchê, Térmico, Thermo Lam, BOPP Branco, BOPP Metalizado, BOPP Transparente, PEAD, BOPP Thermo), tipo de adesivo, aplicações recomendadas, durabilidade e acabamento. Corte digital sob medida — qualquer tamanho.
+- [Pulseiras de identificação](https://catalogo-microrar.vercel.app/#pulseiras): 7 modelos para hospitais, clínicas, laboratórios, eventos, hotéis e resorts — Pulseira RN, PVC Botão Inviolável, BOPP Thermo, Thermo LAM, Térmica, BOPP com Ribbon e Pulseira em folha (laser).
+- [Ribbons](https://catalogo-microrar.vercel.app/#ribbons): três opções para impressão térmica — Ribbon de Cera (econômico, papéis comuns), Ribbon Misto (durabilidade e qualidade) e Ribbon de Resina (máxima resistência a abrasão, calor e químicos).
+- [Outsourcing de impressão](https://catalogo-microrar.vercel.app/#outsourcing): locação de impressoras laser (HP M408, M432, E52645; Ricoh M320, P311), laser coloridas (Samsung X4220, X4300, C4062, C4010), jato de tinta (Epson C5810), térmicas (Zebra ZD220, ZD230, ZT230, ZT231, ZT411; GAINSGHA GS2208D), scanners (Kodak E1030). Manutenção preventiva, suprimentos e suporte técnico inclusos.
+
+## Atendimento
+
+- Site oficial: https://www.microrar.com.br/
+- Instagram: https://www.instagram.com/microrarsolucoes
+- LinkedIn: https://br.linkedin.com/company/microrar-informática
+
+## Contexto
+
+- País: Brasil
+- Idioma: Português (pt-BR)
+- Mercado: B2B
+- Fundação: 2005
+- Diferenciais: atendimento técnico especializado, prazo cumprido, soluções sob medida, certificação Great Place to Work.
